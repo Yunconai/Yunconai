@@ -1,12 +1,22 @@
-# 👋 嗨，我是 云可奈 Yunconai！
+# 👋 Hi there, Yunconai here!
 
-欢迎来到我的 GitHub 主页！
+Welcome!
 
-## 🔗 社交账号
+## ☁ About Me
 
-- B站：[云可奈](https://space.bilibili.com/494011099)
-- X (旧推特)：[@Yunconai](https://x.com/Yunconai)
-- Steam：[Yunconai](https://steamcommunity.com/id/Yunconai/)
-- Pixiv：[Yunconai](https://www.pixiv.net/users/116428919)
+- Name: 云可奈, Yunconai
+- Languages: Chinese, English
 
-谢谢你的到访！
+## 🔗 Contact
+
+- Bilibili：[云可奈](https://space.bilibili.com/494011099)
+
+That's all, haha.
+I'm a lazy guy who doesn't want to do anything. 
+But I have a great dream. Well, yeah......
+I guess, that will be a dream, just a dream, living in my head forever.
+And it's 01:44 now. I don't know why I am still sitting by the screen instead of going to sleep.
+I'd like to live in my slow time, but the world runs so fast.
+I don't know, maybe I am too easily over-dependent and too afraid of losing.
+I'm going to get some sleeeeeeeeeeep. Hope tomorrow will be a good day.
+Thank you for reading all these meaningless words. ❤️
